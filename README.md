@@ -33,7 +33,7 @@ There is also a free Claude skill, [Design from my references](https://github.co
 
 ## Cursor
 
-One click: [add Cuelore to Cursor](https://cursor.com/install-mcp?name=cuelore&config=eyJ1cmwiOiJodHRwczovL2N1ZWxvcmUuY29tL21jcCJ9), press Install, then Connect, and sign in.
+One click: on [cuelore.com/docs/ai](https://cuelore.com/docs/ai), use "add Cuelore to Cursor", press Install, then Connect, and sign in.
 
 Or add this to `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (one project):
 
@@ -76,7 +76,7 @@ Add a remote MCP server with the address `https://cuelore.com/mcp`, then connect
 | `get_style_guide` | Read | A board as a style guide: its colours with roles as CSS variables, type, mood and what to borrow. |
 | `add_item` | Write (Pro) | Saves a link or image to your library. |
 | `update_item` | Write (Pro) | Changes the title, note, tags, category or boards of a save. |
-| `delete_item` | Write (Pro) | Removes a save from your library. |
+| `delete_item` | Write (Pro) | Moves a save to the trash, where it can be restored for 30 days. |
 
 ## Try it
 
